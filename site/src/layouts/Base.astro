@@ -6,7 +6,7 @@ import { church } from '../data/church';
 interface Props { title?: string; description?: string; navOnLight?: boolean }
 const {
   title = church.name,
-  description = `${church.motto.join(' ')}, ${church.name}`,
+  description = `${church.motto}, ${church.name}`,
   navOnLight = false,
 } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');

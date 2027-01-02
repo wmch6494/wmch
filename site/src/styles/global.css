@@ -134,15 +134,15 @@ body.nav-on-light .nav-cta { background: var(--ink); color: #fff !important; }
 }
 .hero .ov { color: rgba(255,255,255,0.66); display: block; margin-bottom: 22px; }
 .hero h1 {
-  margin: 0 0 28px; font-weight: 900; letter-spacing: -0.045em; line-height: 1.1;
-  font-size: clamp(46px, 8.6vw, 108px); text-wrap: balance;
+  margin: 0 0 14px; font-weight: 900; letter-spacing: -0.045em; line-height: 1.1;
+  font-size: min(10.2vw, clamp(46px, 8.6vw, 108px)); text-wrap: balance;
 }
+.hero .motto-scripture { margin: 0 0 28px; font-size: clamp(16px, 2vw, 21px); font-weight: 600; }
 .hero h1 .w { display: inline-block; }
 @media (prefers-reduced-motion: no-preference) {
   .js .hero h1 .w { opacity: 0; transform: translateY(0.45em) rotate(1.5deg); animation: word-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
   .js .hero h1 .w:nth-of-type(2) { animation-delay: 0.1s; }
   .js .hero h1 .w:nth-of-type(3) { animation-delay: 0.22s; }
-  .js .hero h1 .w:nth-of-type(4) { animation-delay: 0.34s; }
   @keyframes word-in { to { opacity: 1; transform: none; } }
 }
 .hero p.sub { margin: 0 0 38px; font-size: clamp(16px, 2vw, 19px); color: rgba(255,255,255,0.82); max-width: 44em; }
